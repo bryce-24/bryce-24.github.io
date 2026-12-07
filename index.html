@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bryce Normile</title>
+<meta name="description" content="Bryce Normile, CS student at the University of Idaho. roomtour, a Kalshi paper trader, and a NASA TechEdSat lunar rover.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,300..900;1,400&family=Chivo+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="mark" href="#" aria-label="Back to top">
+    <span class="cube" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+  </a>
+  <nav>
+    <a href="#work">work</a>
+    <a href="media/Bryce_Normile_Resume.pdf" target="_blank" rel="noopener">résumé</a>
+    <a href="mailto:brycenormile@gmail.com">email</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="intro">
+  <h1>Bryce Normile</h1>
+  <p class="lede">CS student at the University of Idaho, graduating May 2027. Currently working on a lunar rover for NASA TechEdSat.</p>
+  <p class="meta">Moscow, ID &middot; C++ / Python &middot; <a href="mailto:brycenormile@gmail.com">brycenormile@gmail.com</a></p>
+</section>
+
+<section id="work" class="work">
+
+  <article class="project" id="roomtour" style="--sticker: var(--c-o)">
+    <div class="p-side">
+      <div class="p-note"><span class="sticker"></span><span class="year">2026&ndash;now</span></div>
+      <h2>roomtour</h2>
+      <p class="live"><a href="https://roomtour.me" target="_blank" rel="noopener">roomtour.me</a></p>
+      <p>Make a 3D copy of your bedroom in the browser, then go visit other people's!</p>
+      <p>All the furniture is built in code, no model files. Rooms can be any shape.</p>
+      <p class="stack">react, typescript, three.js, firebase</p>
+    </div>
+    <div class="clips" data-clips>
+      <div class="clip-frame">
+        <video data-clip="visit" src="media/roomie-visit.mp4" poster="media/roomie-visit.jpg" muted loop playsinline preload="metadata"></video>
+        <video data-clip="editor" src="media/roomie-editor.mp4" poster="media/roomie-editor.jpg" muted loop playsinline preload="none" hidden></video>
+        <video data-clip="explore" src="media/roomie-explore.mp4" poster="media/roomie-explore.jpg" muted loop playsinline preload="none" hidden></video>
+        <button class="playpause" type="button" aria-label="Pause video"></button>
+      </div>
+      <div class="clip-tabs" role="tablist" aria-label="roomtour clips">
+        <button role="tab" aria-selected="true" data-for="visit">visit</button>
+        <button role="tab" aria-selected="false" data-for="editor">edit</button>
+        <button role="tab" aria-selected="false" data-for="explore">search</button>
+      </div>
+    </div>
+  </article>
+
+  <article class="project" id="kalshi" style="--sticker: var(--c-g)">
+    <div class="p-side">
+      <div class="p-note"><span class="sticker"></span><span class="year">2026&ndash;now</span></div>
+      <h2>Kalshi paper trader</h2>
+      <p>Eight strategies paper-trading Kalshi's 15-minute crypto markets off live order books. 15,000+ trades so far.</p>
+      <p class="stack">python, websockets, sqlite</p>
+    </div>
+    <div class="clip-frame dark">
+      <video src="media/kalshi-dashboard.mp4" poster="media/kalshi-dashboard.jpg" muted loop playsinline preload="metadata"></video>
+      <button class="playpause" type="button" aria-label="Pause video"></button>
+    </div>
+  </article>
+
+  <article class="project" id="rover" style="--sticker: var(--c-r)">
+    <div class="p-side">
+      <div class="p-note"><span class="sticker"></span><span class="year">2026&ndash;now</span></div>
+      <h2>Lunar rover</h2>
+      <p>Senior capstone with NASA TechEdSat. $3,000 budget, 6&nbsp;kg&nbsp;max.</p>
+      <p>Still in early prototyping phase. I'm working on path planning in&nbsp;C++ and camera&nbsp;+&nbsp;IMU localization in&nbsp;F&nbsp;Prime.</p>
+      <p class="stack">c++, f prime, raspberry pi</p>
+    </div>
+    <img class="photo" src="media/rover.jpg" alt="3D-printed rover prototype with spoked wheels and a Raspberry Pi inside, on a lab table next to a NASA sticker" width="1600" height="1200" loading="lazy">
+  </article>
+
+  <article class="project" id="budgetwizard" style="--sticker: var(--c-y)">
+    <div class="p-side">
+      <div class="p-note"><span class="sticker"></span><span class="year">2025</span></div>
+      <h2>BudgetWizard</h2>
+      <p>Grant budget manager for university research. Auto-approves expense requests that pass compliance checks and flags the rest.</p>
+      <p class="stack">react, flask, mysql</p>
+    </div>
+    <img class="photo shot" src="media/budgetwizard.jpg" alt="BudgetWizard proposal budget screen with personnel rows and yearly totals" width="1440" height="900" loading="lazy">
+  </article>
+
+  <article class="project" id="baldening" style="--sticker: var(--c-b)">
+    <div class="p-side">
+      <div class="p-note"><span class="sticker"></span><span class="year">2025</span></div>
+      <h2>The Baldening</h2>
+      <p>Unity game made with five other people. I co-led, helped run our Git, wrote enemy pathing and got it working on Android.</p>
+      <p class="stack">unity, c#</p>
+      <p><a href="https://socksnsandles.itch.io/the-baldening" target="_blank" rel="noopener">Play it on itch.io</a></p>
+    </div>
+    <div class="clip-frame wide">
+      <video src="media/baldening-gameplay.mp4" poster="media/baldening-gameplay.jpg" muted loop playsinline preload="metadata"></video>
+      <button class="playpause" type="button" aria-label="Pause video"></button>
+    </div>
+  </article>
+
+</section>
+
+<section class="others" id="other">
+  <h2>Other projects</h2>
+  <div class="o-grid">
+    <div class="o-item">
+      <img src="media/other-colorful.jpg" alt="Colorful home screen: this week's six colors and a countdown to the next set" width="800" height="500" loading="lazy">
+      <h3>Colorful <span class="year">2026</span></h3>
+      <p>Weekly photo challenge app. Everyone gets the same grid of colors each Monday and has to find and photograph them in real life.</p>
+      <p class="stack">flutter, dart, firebase</p>
+    </div>
+    <div class="o-item">
+      <img src="media/other-crocodile.jpg" alt="Bar chart of the ten most important features in the XGBoost model, led by one species and CO2 emissions" width="800" height="500" loading="lazy">
+      <h3>Crocodile conservation model <span class="year">2025</span></h3>
+      <p>Two-person ML project. I built the XGBoost model that predicts a crocodile species' conservation status from its country's CO2, energy and GDP data.</p>
+      <p class="stack">python, xgboost, scikit-learn</p>
+    </div>
+    <div class="o-item">
+      <img src="media/other-lettermybox.jpg" alt="letter my box home page with a username field" width="800" height="500" loading="lazy">
+      <h3>letter my box <span class="year">2025</span></h3>
+      <p>Enter a Letterboxd username and it scrapes your ratings to show how far off you are from everyone else's average. (No&nbsp;longer&nbsp;active.)</p>
+      <p class="stack">python, flask, beautifulsoup</p>
+    </div>
+    <div class="o-item">
+      <img src="media/other-comfytimer.jpg" alt="Comfy Timer page with the timer and play button" width="800" height="500" loading="lazy">
+      <h3>Comfy Timer <span class="year">2025</span></h3>
+      <p>A web timer whose alarm starts quiet and slowly gets louder.</p>
+      <p class="stack">javascript, html, css</p>
+    </div>
+  </div>
+</section>
+
+<footer class="contact" id="contact">
+  <p>Email me at <a href="mailto:brycenormile@gmail.com">brycenormile@gmail.com</a>.</p>
+  <p class="meta"><a href="https://github.com/bryce-24" target="_blank" rel="noopener">github</a> &middot; <a href="media/Bryce_Normile_Resume.pdf" target="_blank" rel="noopener">résumé (pdf)</a></p>
+</footer>
+
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>

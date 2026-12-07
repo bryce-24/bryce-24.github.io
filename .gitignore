@@ -1,0 +1,9 @@
+# Publish only the site. Everything else (assets/ originals incl. the phone-number
+# résumé and the 495 MB recording, tools/, CLAUDE.md) stays local.
+/*
+!/.gitignore
+!/index.html
+!/styles.css
+!/main.js
+!/favicon.svg
+!/media/
